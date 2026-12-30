@@ -66,3 +66,4 @@ build/
 
 ## Disclaimer
 This project is not affiliated with or endorsed by Microsoft. Xbox and Xbox 360 are trademarks of Microsoft. Use it only with games you own, and follow the laws where you live.
+Built with the help of AI. Back up anything on your console that you can't afford to lose.
